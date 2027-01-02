@@ -83,7 +83,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\we-folder-sync.ps1 -Mode S
 | `-NoOpen`                          | 免令牌上传时不自动打开浏览器      |
 | `-IgnoreRunning`                   | 跳过「小红车运行中」检查（一般不建议） |
 
-## 常见问题
+## 常见问题1.0
 
 - **提示小红车正在运行**：必须先托盘「退出」，仅关闭窗口进程仍在，写入会被拒绝。
 - **找不到小红车安装目录**：确认已安装小红车；或用 `-WeDir` 指定安装目录。
